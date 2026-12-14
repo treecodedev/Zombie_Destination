@@ -16,11 +16,14 @@ Acción 2D en *pixel art*, hecho con Godot. Una noche, la ciudad cae. Tú corres
 
 ### Descarga directa
 
-* **Prototipo (Web):** [ZombieDestination/play](https://treecode.dev/proyectos/ZombieDestination/play/index.html)
-* **Android (APK para instalar):** [ZombieDestination/download/apk](https://github.com/treecodedev/Zombie_Destination/raw/refs/heads/main/download/ZombieDestination.apk)
-* **Windows (64 bits):** [ZombieDestination/download/windows](https://github.com/treecodedev/Zombie_Destination/raw/refs/heads/main/download/ZombieDestinationWindows.zip)
-* **Linux (x86_64):** [ZombieDestination/download/linux](https://github.com/treecodedev/Zombie_Destination/raw/refs/heads/main/download/ZombieDestinationLinux.zip)
-* **macOS (App para Mac):** [ZombieDestination/download/macOs](https://github.com/treecodedev/Zombie_Destination/raw/refs/heads/main/download/ZombieDestinationMac.zip)
+
+| Plataforma | Descarga |
+|---|---|
+| 🌐 **Web (prototipo)** | [ZombieDestination/play](https://treecode.dev/proyectos/ZombieDestination/play/index.html) |
+| 🤖 **Android (APK)** | [ZombieDestination/download/apk](https://github.com/treecodedev/Zombie_Destination/raw/refs/heads/main/download/ZombieDestination.apk) |
+| 🪟 **Windows (64 bits)** | [ZombieDestination/download/windows](https://github.com/treecodedev/Zombie_Destination/raw/refs/heads/main/download/ZombieDestinationWindows.zip) |
+| 🐧 **Linux (x86_64)** | [ZombieDestination/download/linux](https://github.com/treecodedev/Zombie_Destination/raw/refs/heads/main/download/ZombieDestinationLinux.zip) |
+| 🍎 **macOS** | [ZombieDestination/download/macOs](https://github.com/treecodedev/Zombie_Destination/raw/refs/heads/main/download/ZombieDestinationMac.zip) |
 
 ### Tiendas oficiales
 
@@ -64,23 +67,56 @@ Cada mundo empieza más duro que el anterior. Al completar uno se abre el siguie
 | 7 | **Los laboratorios** | El ascensor de evacuación | Científico Mutado, Sujeto de Contención, Portador de Esporas y Espécimen Ágil |
 | 8 | **La base militar** | Un camión blindado en la salida | Soldado Acorazado, Antidisturbios, Operador de Gas y Oficial Táctico |
 
-<p align="center">
-  <img src="capturas/mundo-ciudad.png" alt="1 · La ciudad" width="420">
-  <img src="capturas/mundo-puerto.png" alt="2 · El puerto" width="420">
-</p>
-<p align="center">
-  <img src="capturas/mundo-hospital.png" alt="3 · El hospital" width="420">
-  <img src="capturas/mundo-granja.png" alt="4 · La granja" width="420">
-</p>
-<p align="center">
-  <img src="capturas/mundo-metro.png" alt="5 · El túnel del metro" width="420">
-  <img src="capturas/mundo-aeropuerto.png" alt="6 · El aeropuerto" width="420">
-</p>
-<p align="center">
-  <img src="capturas/mundo-laboratorios.png" alt="7 · Los laboratorios" width="420">
-  <img src="capturas/mundo-base-militar.png" alt="8 · La base militar" width="420">
-</p>
-<p align="center"><sub>De izquierda a derecha y de arriba abajo: la ciudad, el puerto, el hospital, la granja, el túnel del metro, el aeropuerto, los laboratorios y la base militar.</sub></p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="capturas/mundo-ciudad.png" alt="1 · La ciudad" width="100%"><br>
+      <b>1 · La ciudad</b><br>
+      <sub>Meta: El último tren de la estación</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="capturas/mundo-puerto.png" alt="2 · El puerto" width="100%"><br>
+      <b>2 · El puerto</b><br>
+      <sub>Meta: Un barco al final del muelle</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="capturas/mundo-hospital.png" alt="3 · El hospital" width="100%"><br>
+      <b>3 · El hospital</b><br>
+      <sub>Meta: Un helicóptero en la azotea</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="capturas/mundo-granja.png" alt="4 · La granja" width="100%"><br>
+      <b>4 · La granja</b><br>
+      <sub>Meta: Una avioneta en una pista de tierra</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="capturas/mundo-metro.png" alt="5 · El túnel del metro" width="100%"><br>
+      <b>5 · El túnel del metro</b><br>
+      <sub>Meta: El último tren del metro</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="capturas/mundo-aeropuerto.png" alt="6 · El aeropuerto" width="100%"><br>
+      <b>6 · El aeropuerto</b><br>
+      <sub>Meta: Un avión con la escalerilla bajada</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="capturas/mundo-laboratorios.png" alt="7 · Los laboratorios" width="100%"><br>
+      <b>7 · Los laboratorios</b><br>
+      <sub>Meta: El ascensor de evacuación</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="capturas/mundo-base-militar.png" alt="8 · La base militar" width="100%"><br>
+      <b>8 · La base militar</b><br>
+      <sub>Meta: Un camión blindado en la salida</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
