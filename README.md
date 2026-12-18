@@ -10,6 +10,8 @@ Acción 2D en *pixel art*, hecho con Godot. Una noche, la ciudad cae. Tú corres
 
 **Plataformas:** Android, iPhone (iOS), Windows, Linux y Mac.
 
+**Controles:** teclado, pantalla táctil o mando (Bluetooth o USB), también en el móvil.
+
 ---
 
 ## Descargas y tiendas
@@ -174,14 +176,15 @@ Los cinco clásicos aparecen en todos los mundos; desde el metro, cada mundo tra
 
 ## Controles
 
-| Acción | Teclado | Pantalla táctil |
-|---|---|---|
-| Moverse | ← → (o A, D) | Joystick a la izquierda |
-| Saltar (mantén para saltar más) | Z, Espacio, ↑ o W | Botón SALTO |
-| Golpear | X o J | Botón GOLPE |
-| Disparar | C o K | Botón TIRO |
-| Pausa | P o Esc | Botón II |
-| Silencio | M | Botón M |
-| Elegir en menús y pantallas | Flechas y Enter | Tocar el botón |
+| Acción | Teclado | Pantalla táctil | Mando |
+|---|---|---|---|
+| Moverse | ← → (o A, D) | Joystick a la izquierda | Stick izquierdo o cruceta |
+| Saltar (mantén para saltar más) | Z, Espacio, ↑ o W | Botón SALTO | A |
+| Golpear | X o J | Botón GOLPE | X |
+| Disparar | C o K | Botón TIRO | B o gatillo derecho |
+| Pausa | P o Esc | Botón II | Start |
+| Silencio | M | Botón M | Select |
+| Elegir en menús y pantallas | Flechas y Enter | Tocar el botón | Cruceta o stick y A |
+| Continuar tras un nivel | Enter | Tocar la pantalla | A o Start |
 
-Los controles táctiles aparecen solo en pantallas táctiles.
+Los controles táctiles aparecen solo en pantallas táctiles y se ocultan mientras haya un mando conectado. Con el mando, las ayudas del juego nombran sus botones, y si se desconecta en plena partida el juego se pausa. En un mando de PlayStation, A es ✕, B es ○ y X es □.
